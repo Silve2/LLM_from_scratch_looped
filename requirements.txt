@@ -1,0 +1,9 @@
+torch
+numpy
+datasets
+transformers
+wandb
+tqdm
+lm-eval      # lm_eval_runner.py (zero-shot benchmarks)
+matplotlib   # scripts/make_charts.py
+pytest       # tests/
